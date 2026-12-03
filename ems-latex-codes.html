@@ -18,6 +18,17 @@
 	<p class="ex1"><a href="home.html" class="button"><button type="button">HOME</button></a>	
 <a href="ems-default-query.html" class="button"><button type="button">EMS Default Query</button></a>
 <h1 style="text-align: center; background-color: lightblue; font-size: 40pt">EMS LaTeX Codes</h1>
+
+<h1 style="font-family: cursive">Reduce the Grid opacity in overpic environment</h1>
+<pre><code>
+\makeatletter
+\patchcmd{\OVP@picture}
+  {\grid(}
+  {\color{black!25}\grid(}
+  {}{}
+\makeatother
+</code></pre>
+		
 <h1 style="font-family: cursive">Increase the size of \langle ... \rangle</h1>
 <pre><code>
 \usepackage{tikz}
