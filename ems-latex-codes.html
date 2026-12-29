@@ -26,9 +26,26 @@ Use, indeed,<br/>
 <code>\PassOptionsToPackage{inline}{enumitem}</code><br/>
 Add in this the preamble:</p>		
 <pre><code>
-
-	
+\newlist{inumerate}{enumerate*}{1}
+\setlist[inumerate,1]{%
+label=(\roman*),
+labelwidth=0pt,
+labelsep=0pt,
+itemindent=0pt,
+leftmargin=0pt,
+afterlabel=\,,
+itemjoin=\hspace{4pt},
+itemjoin*=\hspace{4pt}
+}
 </code></pre>
+<p>and use <code>\begin{inumerate} … \end{inumerate}</code><br/>
+instead of <code>\begin{enumerate*} … \end{enumerate*}</code>.<br/>
+<br/>
+How do you like it?<br/>
+<br/>
+Best regards,<br/>
+Gabriella</p>
+	
 
 <h1 style="font-family: cursive">Reduce the Grid opacity in overpic environment</h1>
 <pre><code>
