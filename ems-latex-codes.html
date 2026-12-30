@@ -18,6 +18,16 @@
 	<p class="ex1"><a href="home.html" class="button"><button type="button">HOME</button></a>	
 <a href="ems-default-query.html" class="button"><button type="button">EMS Default Query</button></a>
 <h1 style="text-align: center; background-color: lightblue; font-size: 40pt">EMS LaTeX Codes</h1>
+<h1 style="font-family: cursive">Setting the Russian font</h1>
+<pre><code>
+	\DeclareRobustCommand\cyr{%
+  \renewcommand\rmdefault{wncyr}%
+  \renewcommand\sfdefault{wncyss}%
+  \renewcommand\encodingdefault{OT2}%
+  \normalfont
+  \selectfont}
+</code></pre>
+		
 <h1 style="font-family: cursive">Creating an Inline List</h1>
 <p>Subject: GGD-971 - Clarification<br/>
 Dear Kumaran,<br/>
